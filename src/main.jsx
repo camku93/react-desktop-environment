@@ -1,0 +1,16 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "@fortawesome/fontawesome-free/css/all.min.css";
+import "./index.css";
+import App from "./App.jsx";
+import { applyColor } from "./color.js";
+import { limitTextScale } from "./textScale.js";
+
+applyColor();
+limitTextScale();
+
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);
