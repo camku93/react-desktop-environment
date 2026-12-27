@@ -5,7 +5,7 @@ export default {
   url: "https://example.com",
 
   os: "MyOS",
-  hostname: "mysite",
+  hostname: "localhost",
   username: "guest",
   kernel: "linux-libre",
   kernelVersion: "6.9.3-gnu",
@@ -36,7 +36,7 @@ export default {
     about: "📖",
     sysinfo: "ℹ️",
     reset: "🔄",
-    disc: "💿",
+    disc: "img/disc.svg",
   },
 
   apps: [

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="47" fill="#c3cdd6"/>
+  <path d="M50 50 L94.2 66.1 A47 47 0 0 1 87.0 78.9 Z" fill="#f3c6d8"/>
+  <path d="M50 50 L87.0 78.9 A47 47 0 0 1 77.6 88.0 Z" fill="#f5eab8"/>
+  <path d="M50 50 L77.6 88.0 A47 47 0 0 1 66.1 94.2 Z" fill="#bfe8c8"/>
+  <path d="M50 50 L66.1 94.2 A47 47 0 0 1 51.6 97.0 Z" fill="#a9dcf0"/>
+  <path d="M50 50 L30.1 92.6 A47 47 0 0 1 16.8 83.2 Z" fill="#eef3f7"/>
+  <path d="M50 50 L5.8 33.9 A47 47 0 0 1 13.0 21.1 Z" fill="#f3c6d8"/>
+  <path d="M50 50 L13.0 21.1 A47 47 0 0 1 22.4 12.0 Z" fill="#f5eab8"/>
+  <path d="M50 50 L22.4 12.0 A47 47 0 0 1 33.9 5.8 Z" fill="#bfe8c8"/>
+  <path d="M50 50 L33.9 5.8 A47 47 0 0 1 48.4 3.0 Z" fill="#a9dcf0"/>
+  <path d="M50 50 L69.9 7.4 A47 47 0 0 1 83.2 16.8 Z" fill="#eef3f7"/>
+  <circle cx="50" cy="50" r="47" fill="none" stroke="#8d99a5" stroke-width="2"/>
+  <circle cx="50" cy="50" r="17" fill="#dbe2e8" stroke="#8d99a5"/>
+  <circle cx="50" cy="50" r="8" fill="#18181b" stroke="#8d99a5"/>
+</svg>

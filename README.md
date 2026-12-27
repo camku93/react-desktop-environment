@@ -31,7 +31,7 @@ Most of the settings are in `site.config.js`:
 - **kernel, kernelVersion:** what you see in `uname`, `pacman` and the system files, like `linux` and `6.9.3-arch1`.
 - **color:** the highlight color. Any [Tailwind color](https://tailwindcss.com/docs/colors) works, like `blue`, `emerald` or `rose`.
 - **gray:** the shade of gray for everything else. You can use `zinc`, `slate`, `gray`, `neutral` or `stone`.
-- **logo, favicon, icons:** these are all emojis. If you'd rather use your own images, put them in `public/img` and write where they are, like `"img/logo.svg"`. The `icons` can also be [Font Awesome](https://fontawesome.com/search?ic=free) names, like `"fa-house"`.
+- **logo, favicon, icons:** these are emojis, except for the start button and the disc in the music player. If you'd rather use your own images, put them in `public/img` and write where they are, like `"img/logo.svg"`. The `icons` can also be [Font Awesome](https://fontawesome.com/search?ic=free) names, like `"fa-house"`.
 - **wallpaper:** blank by default. Pictures go in `public/img`, same as the icons.
 - **effects:** the noise and lines that make it look like an old monitor. `false` turns them off.
 - **apps:** what's on the desktop and in the start menu. Delete a line to get rid of an app. A line with a `path` opens a folder, and one with an `href` opens another website. `menuOnly` means it's only in the start menu.
