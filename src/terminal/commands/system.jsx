@@ -44,7 +44,7 @@ export default function systemCommands(ctx) {
                 <Icon icon={config.logo} size={compact ? "5rem" : "7rem"} />
               </td>
               <td className="leading-[1.4] whitespace-pre">
-                <span className="text-slate-200 font-bold">{session.user}@{config.hostname}</span>
+                <span className="text-ui-200 font-bold">{session.user}@{config.hostname}</span>
                 {"\n"}
                 <span className="text-ui-700">──────────────────</span>
                 {info.map(([k, v]) => (

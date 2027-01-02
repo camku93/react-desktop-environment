@@ -12,8 +12,8 @@ export default {
 
   version: 1,
 
-  color: "blue",
-  gray: "zinc",
+  color: "neutral",
+  gray: "neutral",
   logo: "🖥️",
   favicon: "🖥️",
   wallpaper: "",

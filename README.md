@@ -29,8 +29,8 @@ Most of the settings are in `site.config.js`:
 - **os, hostname:** what the terminal calls your system.
 - **username:** who your visitors are logged in as. It's also the name of their home folder, so stick to lowercase letters and numbers.
 - **kernel, kernelVersion:** what you see in `uname`, `pacman` and the system files, like `linux` and `6.9.3-arch1`.
-- **color:** the highlight color. Any [Tailwind color](https://tailwindcss.com/docs/colors) works, like `blue`, `emerald` or `rose`.
-- **gray:** the shade of gray for everything else. You can use `zinc`, `slate`, `gray`, `neutral` or `stone`.
+- **color:** the highlight color. It's gray by default, but any [Tailwind color](https://tailwindcss.com/docs/colors) works, like `blue`, `emerald` or `rose`.
+- **gray:** the shade of gray for everything else. You can use `neutral`, `zinc`, `slate`, `gray` or `stone`.
 - **logo, favicon, icons:** these are emojis, except for the start button and the disc in the music player. If you'd rather use your own images, put them in `public/img` and write where they are, like `"img/logo.svg"`. The `icons` can also be [Font Awesome](https://fontawesome.com/search?ic=free) names, like `"fa-house"`.
 - **wallpaper:** blank by default. Pictures go in `public/img`, same as the icons.
 - **effects:** the noise and lines that make it look like an old monitor. `false` turns them off.
